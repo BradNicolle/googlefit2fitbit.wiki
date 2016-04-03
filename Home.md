@@ -2,6 +2,7 @@
 
 ## TODO:
 * Look into Heroku Scheduler
+* Generalise so that it can work locally, on Heroku, or any other environment without modification
 * Convert timezones correctly (at the moment this is just a hardcoded location) - look into whether Google API records this.
 * Map many types of Google Fit activities into analogous FitBit activies (also weight, food, etc.). More or less make mapping as close to 1:1 as possible.
 * Write Google API wrapper to make access simpler and more self-documenting
